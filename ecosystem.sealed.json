@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-agriculture-workload-scheduler",
+  "iv": "V7doaAlnHmTse3q2",
+  "authTag": "qUTwXLHg2qI1q4J1Vy_THQ",
+  "ciphertext": "1JprZzriX60_py6z-glU8lOWRVJlcldnCQgAiCQcb39X1uBNnQndsLhUIpGMFMrmgoNQGhD8s_j7ZeVE32IXoGNVImJFGD7x0oVW4AJrMvTs8YGLQdICzulYegNMs3T2T81SpjnzEBo_0yxvhEbr5-tC1Y1-SWLJP19b5Hq5TGvM_arduJbhefSO-Pz8CfYxBhaFZSkPUXobPI47_6qmRbxEI9mA0xp5PV-J2935gdC63ynrWvlQgMjS7lsebtqyORpdBNTuvk7UuMewUIrlPJRo3Rtnx8tzBXsbucaqZ57-q7LcvhJaOZUXv2Gt4KAnu9plvcyDl026Ww7Utx2_n2RrL1rDv0o1MWfimTKpPul_7I5IHE-xSU1LHpBxbzc_bFoifCsUD6UwZLS0ufCAeTu-PQWFombISSBzTXdIylRNLMeZi_U6cZ06mG4rIwlX1xvum_esjnqxYsmlSS0Khq4M_eBDU4kJfOlBBWyV5YOXP5rdCTsERVH2wl-gaYdpVdc-n23pntg3Ek1sJUBv_B_fGMqa1XerKlshHTmqYN1yAtRxIQO_nznZORqcNjP7_UF3HY4UxWTYi8SoVkxbEEe4do7wgJFFG593UbgIA-gpxGOZlw7nw5oatTMwZHbMe5A6uwJjqtGrXTPssaiWHWzuTL5QeIWXf3AmzmOSkFf8WNJgyDrzYnkabh89T7JduxCWB9XpfOxCdeF-2c6aEz3GxcGMuE9_ulFGe30FeOTzKD2I4em5ucLnmLk7ZQ_NiEPUknEULcHZzM-0lx0lsFQz6F6XZrvaSirpTw",
+  "encryptedAt": "2026-12-11T05:07:40.147Z"
+}
